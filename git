@@ -1,0 +1,355 @@
+$ level remote2
+$ hint
+Pay attention to the ordering -- commit on main first!
+$ delay 2000
+$ show goal
+$ main
+The command "main" isn't supported, sorry!
+$ objective
+$ o/main
+The command "o/main" isn't supported, sorry!
+$ main
+The command "main" isn't supported, sorry!
+$ objective
+$ HEAD
+The command "HEAD" isn't supported, sorry!
+$ head
+The command "head" isn't supported, sorry!
+$ objective
+$ delay 2000
+$ show goal
+$ main
+The command "main" isn't supported, sorry!
+$ o/main
+The command "o/main" isn't supported, sorry!
+$ delay 20000
+$ show goal
+$ main
+The command "main" isn't supported, sorry!
+$ reset
+$ delay 2000
+$ objective
+$ objective
+$ o/main
+The command "o/main" isn't supported, sorry!
+$ git init
+The command "git init" isn't supported, sorry!
+$ git commit
+$ la -a
+The command "la -a" isn't supported, sorry!
+$ ls -a
+DontWorryAboutFilesInThisDemo.txt
+$ git status
+# On branch main
+# Changes to be committed:
+#
+#    modified: cal/OskiCostume.stl
+#
+# Ready to commit! (as always in this demo)
+$ git add
+There is no concept of adding / staging files, so that option or command is invalid!
+$ git commit
+$ git add README.md # one filegit add . # everything in the current directory
+There is no concept of adding / staging files, so that option or command is invalid!
+$ git config --global core.editor "code --wait"
+The command "git config --global core.editor "code --wait"" isn't supported, sorry!
+$ git config --global core.editor "code --wait"
+The command "git config --global core.editor "code --wait"" isn't supported, sorry!
+$ git commit -m "Add new and folder"
+$ git config --global user.name “kuzeyozgilgit config --global user.email “kuzey@example.com
+The command "git config --global user.name “kuzeyozgilgit config --global user.email “kuzey@example.com" isn't supported, sorry!
+$ git config --global user.name "Full Name"git config --global user.email "you@example.com"
+The command "git config --global user.name "Full Name"git config --global user.email "you@example.com"" isn't supported, sorry!
+$ git log
+Author: Peter Cottle
+Date: Thu Dec 10 2026 11:26:28 GMT+0200 (Eastern European Standard Time)
+
+Add new and folder
+
+Commit: C5
+Author: Peter Cottle
+Date: Thu Dec 10 2026 11:25:32 GMT+0200 (Eastern European Standard Time)
+
+Quick commit. Go Bears!
+
+Commit: C4
+Author: Peter Cottle
+Date: Thu Dec 10 2026 11:22:53 GMT+0200 (Eastern European Standard Time)
+
+Quick commit. Go Bears!
+
+Commit: C3
+Author: Peter Cottle
+Date: Thu Dec 10 2026 11:19:34 GMT+0200 (Eastern European Standard Time)
+
+Quick commit. Go Bears!
+
+Commit: C1
+Author: Peter Cottle
+Date: Thu Dec 10 2026 11:19:34 GMT+0200 (Eastern European Standard Time)
+
+Quick commit. Go Bears!
+
+Commit: C0
+$ git config --global user.name “kuzeyozgilgit config --global user.email “kuzey@example.com”
+The command "git config --global user.name “kuzeyozgilgit config --global user.email “kuzey@example.com”" isn't supported, sorry!
+$ git commit --amend --reset-author
+The option "--reset-author" is not supported!
+$ git commit -am "Add line 2 to readme"
+No need to add files in this demo
+$ git remote add origin https://github.com/<user>/<repo>.gitgit branch -M main git push -u origin main
+The option "-M" is not supported!
+$ git clone https://github.com/Kasparsu/kit25learngit.git learngit2
+The command "git clone https://github.com/Kasparsu/kit25learngit.git learngit2" isn't supported, sorry!
+$ git fetch # download what is new on the remote, change nothing locallygit status # now: behind 'origin/main' by 1 commit, and can be fast-forwarded git log --oneline --all git pull # bring the new commits into the local branch
+The option "--oneline" is not supported!
+$ objective
+$ load
+$ help general
+$ git help
+Git Version PCOTTLE.1.0
+
+Usage:
+git <command> [<args>]
+
+Supported commands:
+
+git commit - 📖 Docs
+    Record changes to the repository
+    --amend
+    -a
+    --all
+    -m
+    --message
+git cherry-pick - 📖 Docs
+    Apply changes from existing commits
+git gc - 📖 Docs
+    Cleanup unnecessary files and optimize the repository
+git pull - 📖 Docs
+    Fetch from and integrate with another repository or branch
+    --force
+    -f
+    --rebase
+git fakeTeamwork
+git clone - 📖 Docs
+    Clone a repository into a new directory
+git fakeCreateRemote - 📖 Docs
+    Create a fake remote repository from the current local repository
+git remote - 📖 Docs
+    Manage set of tracked repositories
+    -v
+git fetch - 📖 Docs
+    Download objects and refs from another repository
+    --force
+    -f
+git branch - 📖 Docs
+    List, create, or delete branches
+    -d
+    --delete
+    -D
+    -m
+    --move
+    -M
+    -f
+    --force
+    -a
+    --all
+    -r
+    --remotes
+    -u
+    --set-upstream-to
+    --contains
+git add - 📖 Docs
+    Add file contents to the staging area
+    -A
+    --all
+    -u
+    --update
+git restore - 📖 Docs
+    Restore working tree files
+    --staged
+    -S
+git reset - 📖 Docs
+    Reset current HEAD to a specified state
+    --hard
+    --soft
+git revert - 📖 Docs
+    Revert some existing commits
+git merge - 📖 Docs
+    Join two or more development histories together
+    --no-ff
+    --squash
+git mergeMR
+    --delete-after-merge
+git rev-list - 📖 Docs
+    List commits reachable from specified commit(s)
+git log - 📖 Docs
+    Show commit logs
+git show - 📖 Docs
+    Show various types of objects
+git rebase - 📖 Docs
+    Reapply commits on top of another base tip
+    -i
+    --solution-ordering
+    --interactive-test
+    --aboveAll
+    -p
+    --preserve-merges
+    --onto
+git status - 📖 Docs
+    Show the working tree status
+git checkout - 📖 Docs
+    Switch branches or restore working tree files
+    -b
+    -B
+git push - 📖 Docs
+    Update remote refs along with associated objects
+    --force
+    -f
+    --delete
+    -d
+git describe - 📖 Docs
+    Give an object a human readable name
+git tag - 📖 Docs
+    Create, list, or delete tag references
+    -d
+    --delete
+git switch - 📖 Docs
+    Switch branches
+    -c
+    --create
+    -C
+    --force-create
+    -t
+    --track
+    -d
+    --detach
+$ save
+Progress copied to clipboard! Paste it somewhere safe to back it up. To restore later, run `load` and paste it in.
+$ git
+Git Version PCOTTLE.1.0
+
+Usage:
+git <command> [<args>]
+
+Supported commands:
+
+git commit - 📖 Docs
+    Record changes to the repository
+    --amend
+    -a
+    --all
+    -m
+    --message
+git cherry-pick - 📖 Docs
+    Apply changes from existing commits
+git gc - 📖 Docs
+    Cleanup unnecessary files and optimize the repository
+git pull - 📖 Docs
+    Fetch from and integrate with another repository or branch
+    --force
+    -f
+    --rebase
+git fakeTeamwork
+git clone - 📖 Docs
+    Clone a repository into a new directory
+git fakeCreateRemote - 📖 Docs
+    Create a fake remote repository from the current local repository
+git remote - 📖 Docs
+    Manage set of tracked repositories
+    -v
+git fetch - 📖 Docs
+    Download objects and refs from another repository
+    --force
+    -f
+git branch - 📖 Docs
+    List, create, or delete branches
+    -d
+    --delete
+    -D
+    -m
+    --move
+    -M
+    -f
+    --force
+    -a
+    --all
+    -r
+    --remotes
+    -u
+    --set-upstream-to
+    --contains
+git add - 📖 Docs
+    Add file contents to the staging area
+    -A
+    --all
+    -u
+    --update
+git restore - 📖 Docs
+    Restore working tree files
+    --staged
+    -S
+git reset - 📖 Docs
+    Reset current HEAD to a specified state
+    --hard
+    --soft
+git revert - 📖 Docs
+    Revert some existing commits
+git merge - 📖 Docs
+    Join two or more development histories together
+    --no-ff
+    --squash
+git mergeMR
+    --delete-after-merge
+git rev-list - 📖 Docs
+    List commits reachable from specified commit(s)
+git log - 📖 Docs
+    Show commit logs
+git show - 📖 Docs
+    Show various types of objects
+git rebase - 📖 Docs
+    Reapply commits on top of another base tip
+    -i
+    --solution-ordering
+    --interactive-test
+    --aboveAll
+    -p
+    --preserve-merges
+    --onto
+git status - 📖 Docs
+    Show the working tree status
+git checkout - 📖 Docs
+    Switch branches or restore working tree files
+    -b
+    -B
+git push - 📖 Docs
+    Update remote refs along with associated objects
+    --force
+    -f
+    --delete
+    -d
+git describe - 📖 Docs
+    Give an object a human readable name
+git tag - 📖 Docs
+    Create, list, or delete tag references
+    -d
+    --delete
+git switch - 📖 Docs
+    Switch branches
+    -c
+    --create
+    -C
+    --force-create
+    -t
+    --track
+    -d
+    --detach
+$ git commit
+$ git cherry-pick
+I expect at least 1 argument(s) for with git cherry-pick
+$ save
+Progress copied to clipboard! Paste it somewhere safe to back it up. To restore later, run `load` and paste it in.
+$ save
+Progress copied to clipboard! Paste it somewhere safe to back it up. To restore later, run `load` and paste it in.
+$ objective
+$ levels
